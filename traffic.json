@@ -259,6 +259,16 @@
     "count": 0,
     "uniques": 0
    }
+  },
+  "2026-11-28": {
+   "clones": {
+    "count": 3,
+    "uniques": 2
+   },
+   "views": {
+    "count": 1,
+    "uniques": 1
+   }
   }
  },
  "snapshots": {
@@ -345,6 +355,12 @@
    "stars": 0,
    "unique_cloners_14d": 138,
    "unique_visitors_14d": 7
+  },
+  "2026-11-29": {
+   "forks": 0,
+   "stars": 0,
+   "unique_cloners_14d": 139,
+   "unique_visitors_14d": 8
   }
  }
 }
