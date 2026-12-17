@@ -3,15 +3,16 @@
 Every `/plugin marketplace add` or update clones this repo, so **unique cloners** is the closest
 public signal to installs. It also counts updates, CI and bots, and GitHub reports it a day late.
 
-- Unique cloners, last 14 days: **64**
-- Sum of daily unique cloners since 2026-11-02: **275**
-- Clones since 2026-11-02: 502; page views: 18
+- Unique cloners, last 14 days: **63**
+- Sum of daily unique cloners since 2026-11-02: **285**
+- Clones since 2026-11-02: 519; page views: 18
 - Stars: 0 · Forks: 0
 
-Updated 2026-12-16 by `.github/workflows/traffic.yml`.
+Updated 2026-12-17 by `.github/workflows/traffic.yml`.
 
 | Day | Unique cloners | Clones | Unique visitors | Views |
 |---|---|---|---|---|
+| 2026-12-16 | 10 | 17 | 0 | 0 |
 | 2026-12-15 | 3 | 4 | 0 | 0 |
 | 2026-12-14 | 13 | 20 | 0 | 0 |
 | 2026-12-13 | 8 | 15 | 1 | 1 |
@@ -41,4 +42,3 @@ Updated 2026-12-16 by `.github/workflows/traffic.yml`.
 | 2026-11-19 | 1 | 2 | 0 | 0 |
 | 2026-11-18 | 7 | 9 | 0 | 0 |
 | 2026-11-17 | 10 | 16 | 0 | 0 |
-| 2026-11-16 | 21 | 33 | 1 | 4 |
